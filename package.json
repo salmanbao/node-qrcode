@@ -29,7 +29,7 @@
     "lint": "standard",
     "pretest": "npm run lint",
     "test": "node test.js",
-    "build": "node build.js",
+    "build": "node init && node build.js",
     "prepublish": "npm run build"
   },
   "bin": {
